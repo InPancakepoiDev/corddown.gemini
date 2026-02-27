@@ -1,2 +1,5 @@
 # corddown.gemini
-Using gemini on corddown fock XD
+Gemini (c) Google inc We are not affiliated with Google.
+# Is Component !
+
+Using Gemini on corddown Help Create And More!
